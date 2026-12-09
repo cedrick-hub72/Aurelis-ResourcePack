@@ -9,8 +9,8 @@ Pack de ressources Java en cours de refonte pour AurelisBoutique 1.2.0.
 
 ### Première arme 3D (alpha)
 
-- `aurora_blade` — Lame de l’Aurore : modèle volumétrique composé de 19 éléments (lame, arête centrale, garde, poignée et pommeau).
-- Projet Blockbench éditable : `blockbench/AuroraBlade-3D.bbmodel`.
+- `aurora_blade` — Lame de l’Aurore : modèle volumétrique v3 composé de 20 éléments connectés (lame affinée, pointe par paliers, garde continue, poignée et pommeau).
+- Projet Blockbench éditable : `blockbench/AuroraBlade-3D.bbmodel` (UV en coordonnées pixel 64×64).
 - Export Java : `assets/aurelis/models/item/aurora_blade.json`.
 - Texture pixel art : `assets/aurelis/textures/item/aurora_blade.png`.
 
