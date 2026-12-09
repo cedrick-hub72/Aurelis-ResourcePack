@@ -7,6 +7,15 @@ Ce dépôt héberge les packs de ressources distribués aux joueurs. Le code sou
 ## Java
 Pack de ressources Java en cours de refonte pour AurelisBoutique 1.2.0.
 
+### Première arme 3D (alpha)
+
+- `aurora_blade` — Lame de l’Aurore : modèle volumétrique composé de 19 éléments (lame, arête centrale, garde, poignée et pommeau).
+- Projet Blockbench éditable : `blockbench/AuroraBlade-3D.bbmodel`.
+- Export Java : `assets/aurelis/models/item/aurora_blade.json`.
+- Texture pixel art : `assets/aurelis/textures/item/aurora_blade.png`.
+
+Le modèle 3D remplace la texture 2D précédente uniquement dans cette branche de travail. Il doit être ouvert dans Blockbench puis testé dans Minecraft Java 26.3 avant toute fusion ou publication.
+
 ### Premiers skins alpha ajoutés
 
 Quatre textures PNG 64×64 transparentes et leurs définitions de modèles sont disponibles sur la branche `refonte/skins-aurelis-v1.2.0` :
